@@ -1,0 +1,1 @@
+Du skal først læse system-behaviour.md og forstå og agere efter dette dokument. herefter skal du lave en implementeringsplan ud fra kravsspecifikationen. Den skal ikke indeholde færdig kode men gerne kode eksempler.  Der skal også defineres en folder struktur for koden. tello_python.py er et rigtigt eksempel på hvordan man forbinder med dronen og får den til at flyve en rute.
