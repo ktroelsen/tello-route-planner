@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Project documentation and setup\n\n- Add project requirements document\n- Add architecture checklist for decision tracking\n- Add implementation guide with workflow\n- Add interaction preferences (go.md)\n- Add .gitignore for .NET/Blazor projects\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(gh --version:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nComplete architecture decisions for FootballTickets\n\nAll 13 architectural decisions documented:\n1. Blazor Web App (.NET 8+) - for server-side scraping\n2. Hybrid folder structure - features + pages/components\n3. DI Services for state - parallel scraping support\n4. SQLite + EF Core + Repository pattern\n5. Mix of inline/code-behind components\n6. MudBlazor UI framework - Material Design\n7. Clean URL routing with query string filters\n8. ILogger + ErrorBoundary for error handling\n9. .NET 8 with Kestrel for local development\n10. Manual testing initially\n11. Self-contained deployment for future hosting\n12. Performance optimization deferred\n13. Best-effort accessibility via MudBlazor\n\nArchitecture approved and ready for implementation.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(dotnet --version:*)",
+      "Bash(dotnet new:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet add package:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dotnet ef migrations:*)",
+      "Bash(dotnet ef database update:*)",
+      "Bash(dotnet tool install:*)",
+      "Bash(playwright install:*)",
+      "Bash(dotnet run:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet test:*)",
+      "Bash(taskkill:*)",
+      "Bash(Stop-Process -Id 47388 -Force)",
+      "Bash(sqlite3:*)",
+      "Bash(Stop-Process -Id 44548 -Force)",
+      "Bash(move /Y ScrapingJobs_new.cs ScrapingJobs.cs)",
+      "Bash(powershell -Command:*)",
+      "Bash(timeout /t 5)",
+      "Bash(powershell -ExecutionPolicy Bypass -File CaptureTestData.ps1 -Url \"https://booking.acmilan.com/en\" -OutputFile \"../tests/FootballTickets.Tests/TestData/ac_milan-ticket-live.html\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
